@@ -40,6 +40,33 @@ If you already have a folder named **Pre-registration-for-economists** in your h
 
 If macOS still blocks the script when launched from Terminal, use the **Open Anyway** steps in Option 1. Running it from Terminal is an alternative launch method, not a way to disable or bypass macOS security checks.
 
+### Option 3 — Clone and launch from Windows Terminal
+
+This option downloads the project with Git and launches it from Windows Terminal. Git must be installed. If you do not have Git, use **Code → Download ZIP** and double-click **Start.cmd** as described in Option 1.
+
+1. Open **Windows Terminal** from the Start menu. Choose a **PowerShell** tab.
+2. Run these commands one at a time:
+
+   ```powershell
+   Set-Location $HOME
+   git clone https://github.com/ThibautArpinon/Pre-registration-for-economists.git
+   Set-Location "$HOME\Pre-registration-for-economists"
+   .\Start.cmd
+   ```
+
+   The first command switches to your user folder, the second downloads the public repository, the third enters the app folder, and the last starts it. If Git reports that the folder already exists, skip the `git clone` command and run the other commands.
+
+3. Keep the Windows Terminal window open while you use the app. It opens in your browser; if it does not, use the local link printed in the terminal.
+
+To launch the app again later, open Windows Terminal and run:
+
+```powershell
+Set-Location "$HOME\Pre-registration-for-economists"
+.\Start.cmd
+```
+
+The launcher checks for Python 3.11 or later and will guide you if it is missing. No extra Python packages are needed.
+
 
 ### Python requirement
 
