@@ -15,6 +15,8 @@ The local app allows to fill in the templates elements and then generate an expo
 
 If macOS says it cannot verify that **Start.command** is free of malware, open **System Settings → Privacy & Security**, scroll to the Security section, and choose **Open Anyway** for **Start.command**. Confirm the prompt, then double-click **Start.command** again. Only do this for a copy downloaded from this repository. See [Apple's instructions](https://support.apple.com/en-us/102445).
 
+If Windows displays **“Windows protected your PC”** or a Microsoft Defender SmartScreen warning when you open **Start.cmd**, select **More info → Run anyway**. Continue only if you downloaded the files from this repository. On a managed computer, your organization may disable this option; in that case, use the Windows Terminal instructions below or contact your IT administrator. See [Microsoft's SmartScreen guidance](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+
 ### Option 2 — Clone and launch from Terminal (macOS)
 
 This option downloads the project with Git and starts it from Terminal. It does not change or disable macOS security settings.
