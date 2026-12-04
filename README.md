@@ -2,7 +2,7 @@
 
 This repository helps to launch the Pre-registration for economists app locally.
 
-The templates are available in the article: [https://hal.science/hal-04943071](https://hal.science/hal-04943071).
+The templates are available in the published article: [https://hal.science/hal-04943071](https://hal.science/hal-04943071). [This a temporary link to the unedited accepted version of the article. The link will be updated as the editorial process progresses.]
 
 The local app allows to fill in the templates elements and then generate an export (PDF, Word, HTML, Markdown, or JSON). The generated document can then be uploaded on a pre-registration repository (e.g., OSF, Zenodo, ResearchBox, or AEA RCT registry).
 
