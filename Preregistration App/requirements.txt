@@ -1,0 +1,2 @@
+# Python 3.11 or later. This project uses the standard library only.
+# No runtime packages are required for local use, builds or deployment.

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite Arpinon's working paper when using the primary-data template."
+title: "Preregistration for Primary Economic Data"
+type: software
+authors:
+  - family-names: Dib
+    given-names: Matéo
+version: 1.5.1
+preferred-citation:
+  type: report
+  title: "Pre-registration for Economists: exhaustive templates for primary and secondary data"
+  authors:
+    - family-names: Arpinon
+      given-names: Thibaut
+  year: 2025
+  institution:
+    name: HAL
+  number: "hal-04943071"
+  url: https://hal.science/hal-04943071

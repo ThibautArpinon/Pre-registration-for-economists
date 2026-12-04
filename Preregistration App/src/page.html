@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="dcterms.references" content="https://hal.science/hal-04943071">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Pre-registration · Primary economic data</title>
+  <style>/* APP_STYLE */</style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the form</a>
+  <header class="appbar">
+    <div class="appbar-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M7 3h7l4 4v14H6V3h1Zm6 0v5h5M9 12h6m-6 4h6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div><strong>Pre-registration</strong><span>Primary economic data</span></div>
+      </div>
+      <p class="source-note header-attribution">Adapted from Thibaut Arpinon’s pre-registration template for primary economic data. <a href="https://hal.science/hal-04943071" rel="noopener noreferrer" target="_blank">Working paper and templates ↗</a></p>
+      <div class="toolbar">
+        <span id="save-status" class="save-status" role="status"><i></i><span>Loading projects…</span></span>
+        <button class="button quiet" type="button" data-action="projects">Projects</button>
+        <button class="button save" type="button" data-action="save" title="⌘S / Ctrl+S">Save</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Protocol navigation">
+      <div class="sidebar-head"><span>Protocol sections</span><span id="step-counter"></span></div>
+      <div class="progress-card">
+        <div><strong>Progress</strong><span id="progress-percent"></span></div>
+        <progress id="progress" max="1" value="0" aria-label="Draft progress"></progress>
+        <p id="progress-note"></p>
+        <ul class="progress-legend" aria-label="Progress status legend">
+          <li><span class="progress-dot" data-state="not-started" aria-hidden="true"></span>Not started</li>
+          <li><span class="progress-dot" data-state="in-progress" aria-hidden="true"></span>In progress</li>
+          <li><span class="progress-dot" data-state="complete" aria-hidden="true"></span>Complete</li>
+        </ul>
+      </div>
+      <nav id="steps" aria-label="Sections"></nav>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <p id="template-introduction-heading" class="template-introduction-heading" hidden></p>
+      <section id="template-introduction" class="template-introduction" aria-label="Template introduction" hidden></section>
+      <div id="project-title-slot"></div>
+      <section id="hero" class="hero" aria-labelledby="step-title"></section>
+      <p id="local-mode-notice" class="notice" hidden>To save projects in individual folders, open the application with the local launcher described in the README.</p>
+      <div id="workspace"></div>
+      <div id="pagination" class="pagination"></div>
+    </main>
+  </div>
+
+  <footer class="page-footer"><p class="source-note">This app was developed by <a href="https://sites.google.com/view/thibautarpinon/home" rel="noopener noreferrer" target="_blank">Thibaut Arpinon</a>, with the help of <a href="https://mateodib.github.io/" rel="noopener noreferrer" target="_blank">Matéo Dib</a>.</p><!-- HOSTED_PRIVACY --></footer>
+
+  <dialog id="project-dialog" aria-labelledby="project-dialog-title">
+    <div class="dialog-top"><h2 id="project-dialog-title">Projects</h2><button class="icon-button" data-action="close-projects" aria-label="Close" type="button">×</button></div>
+    <p>Open an existing project or import a draft JSON file.</p>
+    <p id="project-directory" class="hint"></p>
+    <div id="project-list"></div>
+    <div class="dialog-actions">
+      <button class="button strong" type="button" data-action="new-project">New project</button>
+      <button class="button quiet" type="button" data-action="import">Import draft JSON</button>
+    </div>
+  </dialog>
+  <dialog id="protocol-dialog" aria-labelledby="protocol-dialog-title">
+    <div class="preview-dialog-bar">
+      <h2 id="protocol-dialog-title">Protocol preview</h2>
+      <div class="preview-tools">
+        <button class="button quiet" type="button" data-preview-zoom-out aria-label="Zoom out">−</button>
+        <button class="button quiet" type="button" data-preview-reset aria-label="Reset to fit width">100%</button>
+        <button class="button quiet" type="button" data-preview-zoom-in aria-label="Zoom in">+</button>
+        <button class="button quiet" type="button" data-action="pdf">Download PDF</button>
+        <button class="icon-button" type="button" data-action="preview-close" data-preview-close aria-label="Close preview">×</button>
+      </div>
+    </div>
+    <div class="preview-scroll" data-preview-scroll tabindex="0" aria-label="Scrollable protocol pages">
+      <div class="preview-sheets" data-preview-sheets></div>
+    </div>
+  </dialog>
+  <input id="draft-file" type="file" accept=".json,application/json" hidden>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script>"use strict";
+/* APP_SCRIPT */
+  </script>
+</body>
+</html>
