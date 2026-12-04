@@ -1,11 +1,16 @@
 # Pre-registration for Economists — local app
 
+This repository helps to launch the Pre-registration for economists app locally.
+The local app allows to fill in the templates elements and then generate an export (PDF, Word, HTML, Markdown, or JSON). The generated document can then be uploaded on a pre-registration repository (e.g., OSF, Zenodo, ResearchBox, or AEA RCT registry).
+
+
 ## Start the app
 
 1. On GitHub, choose **Code → Download ZIP**. No GitHub account is needed for a public repository.
 2. Extract the ZIP file.
 3. Keep the **Preregistration App** folder next to the start files.
 4. Double-click **Start.command** on macOS or **Start.cmd** on Windows.
+
 
 ### Python requirement
 
